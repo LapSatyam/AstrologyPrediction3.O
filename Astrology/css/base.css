@@ -1,0 +1,54 @@
+@import url(https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap);
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    transition: 0.35s ease;
+}
+
+:root {
+    --cyan: #00ffff;
+    --green: #00c006;
+    --neon-soft: 0 0 15px;
+    --neon-strong: 0 0 25px;
+    --neon-soft2: 0 0 40px;
+    --neon-strong2: 0 0 50px;
+
+    --speed-slow: 3s;
+    --speed-medium: 1.5s;
+    --speed-fast: 0.3s;
+}
+
+body {
+    background: radial-gradient(circle at 50% 0%, #002222, #000000 70%);
+    height: 109vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #e8ffff;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(var(--cyan) 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.1;
+    animation: gridMove 20s linear infinite;
+}
+
+h1 {
+    position: sticky;
+    top: 30px;
+    margin-bottom: 40px;
+    font-size: 3.1rem;
+    font-weight: 700;
+    text-align: center;
+    color: rgb(247, 247, 247);
+    animation: neonTitle var(--speed-slow) infinite ease-in-out;
+    z-index: 1000;
+}

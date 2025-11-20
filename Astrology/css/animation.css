@@ -1,0 +1,37 @@
+.fade-in {
+    animation: fadeIn 1.25s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gridMove {
+    from { transform: translateY(0); }
+    to { transform: translateY(-40px); }
+}
+
+@keyframes neonTitle {
+    0% { text-shadow: var(--neon-soft2) var(--cyan); }
+    50% { text-shadow: var(--neon-strong2) var(--cyan); }
+    100% { text-shadow: var(--neon-soft2) var(--cyan); }
+}
+
+@keyframes neonInput {
+    0%, 100% { box-shadow: var(--neon-soft) var(--cyan); }
+    50% { box-shadow: var(--neon-strong) var(--cyan); }
+}
+
+@keyframes neonBtn {
+    0% { box-shadow: var(--neon-soft) var(--green); }
+    50% { box-shadow: var(--neon-strong) var(--green); }
+    100% { box-shadow: var(--neon-soft) var(--green); }
+}

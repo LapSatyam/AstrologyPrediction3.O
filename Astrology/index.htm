@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Know your Zodiac</title>
+
+    <link rel="stylesheet" href="./css/base.css">
+
+    <!-- Animations (needs variables from base.css) -->
+    <link rel="stylesheet" href="./css/animation.css">
+
+    <!-- Components (needs animations + base variables) -->
+    <link rel="stylesheet" href="./css/components.css">
+
+</head>
+
+<body>
+    <h1 class="fade-in">Just fill this form & know your true self...</h1>
+
+    <form id="form"class='fade-in'>
+        <input type="text" name="name" id="name" placeholder="Enter Your Name Here..." required>
+        <input type="text" name="surname" id="surname" placeholder="Enter Your Surname Here.." required>
+        <input type="number" name="birthday" id="day" placeholder="Enter Birth Day.." required>
+        <input type="number" name="birthmonth" id="month" placeholder="Enter Birth Month.." required>
+        <input type="number" name="birthyear" id="year" placeholder="Enter Birth Year.." required>
+        <button type="submit">Calculate</button>
+    </form>
+
+    <h2 id="output" class="fade-in"></h2>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
